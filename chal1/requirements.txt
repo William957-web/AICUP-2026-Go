@@ -1,0 +1,14 @@
+# Final CPU stage (scripts/rebuild_submission.sh) was run with exactly these versions (Python 3.14.8); the same file was
+# also obtained with Python 3.13 / numpy 2.2.6 / scipy 1.14.1.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.0.3
+scikit-learn==1.9.0
+joblib==1.6.0
+threadpoolctl==3.8.0
+# GPU stages (identifier training, vectors, read-outs, reverse lookup): torch 2.14.1+cu130 (Colab) / 2.15.0 (RTX 4090)
+torch>=2.14
+# tactical board codes of the --board identifiers (optional: pure-Python fallback, or precompute with identity/bcode_pre.py)
+numba
+# SGF parsing in data_prep/rank_experiment.py
+sgfmill

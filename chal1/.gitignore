@@ -1,0 +1,12 @@
+# data, weights and intermediate files are distributed separately (see README, ARTIFACTS.sha256)
+artifacts/
+tests/
+work/
+*.npz
+*.npy
+*.pt
+*.so
+__pycache__/
+*.pyc
+/submission/
+/README.txt
